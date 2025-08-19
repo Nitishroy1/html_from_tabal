@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms Demonstration</title>
+</head>
+<body>
+   
+    <h1>HTML Forms Demonstration</h1>
+    <h2>1. Contact Form</h2>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <form action="document submitted">
+            <label for="f1">Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your full name" id="f1">
+            <br><br>
+            <label for="f2">Email Address:</label>
+            <input type="email" name="email" placeholder="Enter your email" id="f2">
+            <br><br>
+            <label for="f3">Phone Number:</label>
+            <input type="tel" name="phone" placeholder="Enter your phone number" id="f3">
+            <br><br>
+            <label for="f4">Your Message..</label>
+            <br>
+            <textarea name="message" id="f4" rows="3" placeholder="Type your message here..."></textarea>
+            <br><br>
+            <input type="checkbox" name="subscribe" id="f5">
+            <label for="f5">Subscribe to our newsletter</label>
+            <br><br>
+            <input type="submit" value="Submit">
+            <button type="reset">Clear Form</button>
+        </form>
+        
+    </fieldset>
+     <h2>2. User Registration form</h2>
+    <fieldset>
+    
+     
+        <legend>Create Account</legend>
+       
+        <label for="f6">Username:</label>
+        <input type="text" name="username" placeholder="Username" id="f6">
+        <br><br>
+        <label for="f7">Password:</label>
+        <input type="password" name="password" placeholder="password" id="f7">
+        <br><br>
+        <label for="f8">Confirm Password:</label>
+        <input type="password" name="confirm_password" placeholder="Confirm password" id="f8">
+        <br><br>
+        <label for="f9">Date of Birth:</label>
+        <input type="date" name="dob" value="Date of Birth" id="f9">
+        <br><br>
+        <label for="f10">Gender:</label>
+        <br>
+        <input type="radio" name="gender" value="male" id="f10"> Male<br>
+        <input type="radio" name="gender" value="female" id="f11"> Female<br>
+        <input type="radio" name="gender" value="female" id="f11"> Other
+        <br><br>
+        <label for="f12">Country:</label>
+        <select name="country" id="f12" >
+            <option value="usa">United States</option>
+            <option value="canada">Canada</option>
+            <option value="uk">United Kingdom</option>
+            <option value="australia">Australia</option>
+            <option value="India">India</option>
+            <option value="Japan">Japan</option>
+            <option value="UAE">UAE</option>
+            <option value="Nepal">Nepal</option>
+        </select>
+        <br><br>
+       
+       <input type="checkbox" name="terms" value="agree" > I agree to the <a href="www.google.com">Terms and Conditions</a>
+       <br><br>
+       <button>Register</button>
+       
+    </fieldset>
+    
+    <h2>3. Customer feedback Survey</h2>
+    <form action="document submitted">
+    <fieldset>
+        <legend>Survey Information</legend>
+        
+        <p1>How satisfied are you with our service</p1>
+        <br>
+        <input type="range" name="satisfaction" min="5" max="10" step="1">5/10
+        <p>Which products have you used?(Select all that apply)</p>
+        <input type="checkbox" name="product" value="product1"> Product A<br>
+        <input type="checkbox" name="product" value="product2"> Product B<br>
+        <input type="checkbox" name="product" value="product3"> Product C<br>
+        <input type="checkbox" name="product" value="product3"> Product D<br>
+        <p>How often do you use our services?</p>
+        <select>
+            <option value="excellent">--Please Select--</option>
+            <option value="excellent">Excellent</option>
+            <option value="excellent">Excellent</option>
+            <option value="excellent">Excellent</option>
+            <option value="excellent">Excellent</option>
+        </select>
+        <br><br>
+        Do you have any suggesttion for improvement?
+        <br>
+        <textarea rows="4" placeholder="Inter your thought"></textarea>
+        <br><br>
+        How likely are you to recommend used?
+        <br>
+        <input type="radio" name="recommend" value="yes"> Very likely <br>
+        <input type="radio" name="recommend" value="no"> Likely<br>
+        <input type="radio" name="recommend" value="no"> Neutral<br>
+        <input type="radio" name="recommend" value="no"> Unlikely<br>
+        <input type="radio" name="recommend" value="no"> Very unLikely
+        <br><br>
+        <button>Submit Survey</button>
+    </fieldset>
+    </form>
+    
+    
+
+</body>
+</html>

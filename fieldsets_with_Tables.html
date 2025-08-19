@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demonstrating Fieldsets with Tables</title>
+</head>
+<body>
+    <h1>Demonstrating Fieldsets with Tables </h1>
+    <p>This is a demonstration of using fieldsets and tables in HTML forms.</p>
+    <form action="www.google" method="get">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <table border="1" cellpadding="5" cellspacing="1">
+                <tr >
+                    <th scope="col" colspan="2">Contact Details</th>
+                </tr>
+                <tr>
+                    <td><label for="1"> First Name:</label><br></td>
+                    <td><input type="text" name="name" value="" id="1"></td>
+                </tr>
+                <tr>
+                    <td><label for="2"> Last Name:</label><br></td>
+                    <td><input type="text" name="name" value="" id="2"></td>
+                </tr>
+                <tr>
+                    <td><label for="3"> Email:</label><br></td>
+                    <td><input type="text" name="name" value="" id="3"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="4">Phone:</label>
+                    </td>
+                    <td><input type="number" name="phone" value="" id="4"></td>
+                </tr>
+            </table>
+        </fieldset>
+      
+        <fieldset>
+            <legend>Address Information</legend>
+            <table border="1" cellpadding="5" cellspacing="1">
+                <tr >
+                    <th scope="col" colspan="2">Mailing Address</th>
+                </tr>
+                <tr>
+                    <td><label for="12"> Street:</label><br></td>
+                    <td><input type="text" name="street" value="" id="12"></td>
+                </tr>
+                <tr>
+                    <td><label for="13"> City:</label><br></td>
+                    <td><input type="text" name="city" value="" id="13"></td>
+                </tr>
+                <tr>
+                    <td><label for="14"> State/Province:</label><br></td>
+                    <td><input type="text" name="state" value="" id="14"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="15">Postal Code:</label>
+                    </td>
+                    <td><input type="number" name="postal" value="" id="15"></td>
+                </tr>
+                <tr>
+                    <td><label for="16">Country:</label></td>
+                    <td><input type="text" name="country" value="" id="16"></td>
+                </tr>
+            </table>
+        </fieldset>
+    
+        <fieldset>
+            <legend>Employment History</legend>
+            <caption>Please list your last two employers:</caption>
+            <br><br>
+            <table border="1" cellpadding="5" cellspacing="1">
+                <tr >
+                    <th scope="col" colspan="2">Most Recent Employer</th>
+                </tr>
+                <tr>
+                    <td><label for="12"> Company Name:</label><br></td>
+                    <td><input type="text" name="company" value="" id="12"></td>
+                </tr>
+                <tr>
+                    <td><label for="13"> Position:</label><br></td>
+                    <td><input type="text" name="position" value="" id="13"></td>
+                </tr>
+                <tr>
+                    <td><label for="14"> Years Employed:</label><br></td>
+                    <td><input type="text" name="years_employed" value="" id="14"></td>
+                </tr>
+               
+            </table>
+           <br>
+           
+            <table border="1" cellpadding="5" cellspacing="1">
+                <tr >
+                    <th scope="col" colspan="2">Previous Employer</th>
+                </tr>
+                <tr>
+                    <td><label for="12"> Company Name:</label><br></td>
+                    <td><input type="text" name="company" value="" id="12"></td>
+                </tr>
+                <tr>
+                    <td><label for="13"> Position:</label><br></td>
+                    <td><input type="text" name="position" value="" id="13"></td>
+                </tr>
+                <tr>
+                    <td><label for="14"> Years Employed:</label><br></td>
+                    <td><input type="text" name="years_employed" value="" id="14"></td>
+                </tr>
+                
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>Submit Application</legend>
+            <table border="1" cellpadding="5" cellspacing="1">
+                <tr>
+                    <th><input type="checkbox">I certify that all information provided is correct </th>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="submit" value="Submit Application">
+                    <input type="reset" value="Clear Form"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <h2>Q2) demonstrate the input fields in html 5</h2>
+    <p>This page demonstrates various input fields available in HTML5.</p>
+    <form action="www.google" method="get">
+        <fieldset>
+            <legend>Text Input Types</legend>
+            <h3>Basic Text Input</h3>
+            <label for="p">Enter some text:</label>
+            <input type="text" name="basic_text" placeholder="Enter text here" id="p">
+            <h3>Password Input</h3>
+            <label for="pass">Enter your password:</label>
+            <input type="password" name="password" placeholder="Enter password here" id="pass">
+            <h3>Email Input</h3>
+            <label for="email">Enter your email:</label>
+            <input type="email" name="email" placeholder="Enter email here" id="email">
+            <h3>Search Input</h3>
+            <label for="search">Enter your search query:</label>
+            <input type="search" name="search" placeholder="Search..." id="search">
+            <h3>URL Input</h3>
+            <label for="url">Enter a URL:</label>
+            <input type="url" name="url" placeholder="Enter URL here" id="url">
+            <h3>Telephone Input</h3>
+            <label for="tel">Enter your telephone number:</label>
+            <input type="tel" name="telephone" placeholder="Enter telephone number here" id="tel">
+        </fieldset>
+        <fieldset>
+            <legend>Numeric Input Types</legend>
+            <h3>Number Input</h3>
+            <label for="number">Enter a number:</label>
+            <input type="number" name="number" placeholder="Enter number here" id="number">
+            <h3>Range Input</h3>
+            <label for="range">Select a range:</label>
+            <input type="range" name="range" id="range" min="10" max="50" >50
+        </fieldset>
+        <fieldset>
+            <legend>Date and Time Input Types</legend>
+            <h3>Date Input</h3>
+            <label for="date">Date Input:</label>
+            <input type="date" name="date" id="date">
+            <h3>Time Input</h3>
+            <label for="time">Time Input:</label>
+            <input type="time" name="time" id="time">
+            <h3>Datetime Input</h3>
+            <label for="datetime">Datetime Input:</label>
+            <input type="datetime-local" name="datetime" id="datetime">
+            <h3>Month Input</h3>
+            <label for="month">Month Input:</label>
+            <input type="month" name="month" id="month">
+            <h3>Week Input</h3>
+            <label for="week">Week Input:</label>
+            <input type="week" name="week" id="week">
+        </fieldset>
+        <fieldset>
+            <legend>
+                Selection Input Types
+            </legend>
+            <h3>Checkbox Inputs</h3>
+            <input type="checkbox" name="reading" value="Reading">Reading<br>
+            <input type="checkbox" name="Sports" value="Sports">Sports<br>
+            <input type="checkbox" name="Music" value="Music">Music
+            <h3>Radio Button Inputs</h3>
+            <input type="radio" name="music_genre" value="rock">Rock<br>
+            <input type="radio" name="music_genre" value="pop">Pop<br>
+            <input type="radio" name="music_genre" value="jazz">Jazz
+            <h3>Color picker</h3>
+            <label for="color">Color Input:</label>
+            <input type="color" name="color" id="color">
+        </fieldset>
+        <fieldset>
+            <legend>Special Input Types</legend>
+            <h3>Fil Input</h3>
+            <label for="f">Fil Input:</label>
+            <input type="file" name="file_upload" id="f">
+            <h3>Multiple File Input</h3>
+            <label for="multiple_files">Multiple File Input:</label>
+            <input type="file" name="multiple_files" multiple id="multiple_files">
+            <h3>Hidden Input</h3>
+            <label for="hidden">Hidden Input:</label>
+            <input type="hidden" name="hidden" id="hidden" value="hidden_value">
+        </fieldset>
+        <fieldset>
+            <legend>Input Attributes Demonstration</legend>
+            <h3>Required Attribute</h3>
+            <label for="required_input">Required Input:</label>
+            <input type="text" name="required_input" placeholder="This field is required" required>
+            <h3>Readonly Attribute </h3>
+            <label for="readonly_input">Readonly Input:</label>
+            <input type="text" name="readonly_input" placeholder="This field  cannot be modified" readonly>
+            <h3>Disabled Attribute</h3>
+            <label for="disabled_input">Disabled Input:</label>
+            <input type="text" name="disabled_input" placeholder="This field is disabled" disabled>
+            <h3>Pattern Attribute</h3>
+            <label for="number_input">Number Input:</label>
+            <input type="number" name="number_input" placeholder="Enter 3 digits" pattern="\d{3}" required>
+            <h3>Autocomplete Attribute</h3>
+            <label for="autocomplete">Autocomplete Input:</label>
+            <input type="text" name="autocomplete" value="" autocomplete="on" placeholder="Autocomplete enabled">
+            <h3>Autofocus Attribute</h3>
+            <label for="autofocus">Autofocus Input:</label>
+            <input type="text" name="autofocus" value="" autofocus placeholder="Autofocus enabled">
+            <fieldset>
+                <legend>Related Output Elements</legend>
+                <h3>Output Elements</h3>
+                <input type="number" id="a" value="10">+
+                <input type="number" id="b" value="20">=
+                <output for="a b" name="result" id="result">30</output>
+                <h3>Progress Element</h3>
+                <label for="progress">Progress:</label>
+                <progress value="70" max="100" id="progress"></progress>70%
+                <h3>Meter Element</h3>
+                <label for="meter">Disk Usage:</label>
+                <meter value="0.6" min="0" max="1" id="meter"></meter>75%
+
+            </fieldset>
+        </fieldset>
+    </form>
+
+</body>
+</html>

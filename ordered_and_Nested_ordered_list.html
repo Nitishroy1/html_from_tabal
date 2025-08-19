@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html document with lists</title>
+</head>
+<body>
+    <h1>Ordered and Nested Ordered lists</h1>
+    <h3>Simple Ordered List (Default type="1")</h3>
+    <p>This is a basic ordered list (type="1" is default):</p>
+    <ol type="1">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+        <li>Fourth item</li>
+    </ol>
+    <h2>Nested Ordered List</h2>
+    <p>This demonstrates an ordered list containing another ordered list:</p>
+    <ol type="1">
+        <li>Main item A
+            <ol type="1">
+                <li>Subitem A. 1</li>
+                <li>Subitem A. 2</li>
+            </ol>
+        </li>
+        <li>Main item B
+            <ol type="1">
+                <li>Subitem B. 1</li>
+                <li>Subitem B. 2</li>
+            </ol>
+        </li>
+        <li>Main item C
+            <ol type="1">
+                <li>Subitem C. 1</li>
+                <li>Subitem C. 2</li>
+            </ol>
+        </li>
+    </ol>
+
+    <h1>Unordered and Nested Unordered Lists</h1>
+    <h3>Simple Unordered List (Default type="disc")</h3>
+    <p>This is a basic unordered list (type="disc" is default):</p>
+    <ul type="disc">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+        <li>Fourth item</li>
+    </ul>
+    <h2>Nested Unordered List</h2>
+    <p>This demonstrates an unordered list containing another unordered list:</p>
+    <ul type="disc">
+        <li>Main item A
+            <ul type="disc">
+                <li>Subitem A. 1</li>
+                <li>Subitem A. 2</li>
+            </ul>
+        </li>
+        <li>Main item B
+            <ul type="disc">
+                <li>Subitem B. 1</li>
+                <li>Subitem B. 2</li>
+            </ul>
+        </li>
+        <li>Main item C
+            <ul type="disc">
+                <li>Subitem C. 1</li>
+                <li>Subitem C. 2</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h1>Definition and Nested Definition Lists</h1>
+    <h3>Simple Definition List</h3>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language, the standard language for creating web pages.</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets, used for describing the presentation of a document written in HTML.</dd>
+        <dt>JavaScript</dt>
+        <dd>A programming language that enables interactive web pages and dynamic content.</dd>
+    </dl>
+    <h3>Nested Definition List</h3>
+    <dl>
+        <dt>Web Technologies</dt>
+        <dd>A collection of tools and languages used to build websites and web applications.</dd>
+        <dt>Frontend</dt>
+        <dd>
+            A part of web development that focuses on the user interface and user experience.
+            <dl>
+                <dt>HTML</dt>
+                <dd>Markup language for structuring web content.</dd>
+                <dt>CSS</dt>
+                <dd>Stylesheet language for designing web pages.</dd>
+                <dt>JavaScript</dt>
+                <dd>Scripting language for interactive web features.</dd>
+            </dl>
+            <dt>Backend</dt>
+            <dd>
+                A part of web development that focuses on server-side logic and database interactions.
+                <dl>
+                    <dt>Node.js</dt>
+                    <dd>JavaScript runtime for building server-side applications.</dd>
+                    <dt>Express</dt>
+                    <dd>Web framework for Node.js, used for building APIs.</dd>
+                    <dt>Databases</dt>
+                    <dd>Systems for storing and managing data.</dd>
+                </dl>
+            </dd>
+        </dd>
+    </dl>
+    <h1>Demonstration of HTML Lists and Their Attributes</h1>
+    <p>HTML lists are used to group related items in a structured way. There are three main types of lists:</p>
+    <ul>
+        <li><strong>Ordered Lists</strong> (<code>&lt;ol&gt;</code>): Used for items that have a specific order.
+            <ol type="A" start="2" reversed>
+                <li>Second item (type="A", start="2", reversed)</li>
+                <li>First item</li>
+                <li>Zero item</li>
+            </ol>
+        </li>
+        <li><strong>Unordered Lists</strong> (<code>&lt;ul&gt;</code>): Used for items that do not have a specific order.
+            <ul type="circle">
+                <li>Circle bullet (type="circle")</li>
+                <li>Default bullet</li>
+                <li>Square bullet (type="square")</li>
+            </ul>
+        </li>
+        <li><strong>Definition Lists</strong> (<code>&lt;dl&gt;</code>): Used for terms and their definitions.
+            <dl>
+                <dt title="HyperText Markup Language">HTML</dt>
+                <dd>The standard markup language for web pages.</dd>
+                <dt lang="en">CSS</dt>
+                <dd>Stylesheet language for describing the look of a document.</dd>
+                <dt id="js">JavaScript</dt>
+                <dd>Programming language for web interactivity.</dd>
+            </dl>
+        </li>
+    </ul>
+    <p>Each list type has its own attributes and can be nested within each other to create complex structures.</p>
+    <p><strong>Note:</strong> The <code>type</code> attribute can be used with both ordered lists (<code>&lt;ol&gt;</code>) and unordered lists (<code>&lt;ul&gt;</code>) to change the marker style. The default for ordered lists is <code>type="1"</code> (numbers), and for unordered lists is <code>type="disc"</code> (solid circle).</p>
+</body>
+</html>
